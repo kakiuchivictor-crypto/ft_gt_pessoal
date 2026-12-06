@@ -4,9 +4,7 @@ Tela de Dashboard financeiro do sistema Gestão Pessoal, feita pro projeto de co
 
 ## Como abrir
 
-É só abrir o `index.html` no navegador (duplo clique). Não precisa de servidor, build nem instalar nada.
-
-> Só precisa de internet pra carregar o Tailwind CSS (CDN) e a fonte Manrope (Google Fonts).
+É só abrir o `index.html` no navegador (duplo clique). Não precisa de servidor, build, instalar nada nem internet, o Tailwind e a fonte Manrope já estão salvos dentro do projeto.
 
 ## O que tem na tela
 
@@ -18,9 +16,9 @@ Tela de Dashboard financeiro do sistema Gestão Pessoal, feita pro projeto de co
 ## Tecnologias usadas
 
 - HTML5
-- CSS3 (`css/style.css`)
-- Tailwind CSS via CDN
-- Fonte Manrope (Google Fonts)
+- CSS3 (`css/style.css` pros estilos próprios, `css/tailwind.css` já compilado, sem precisar de internet)
+- Tailwind CSS
+- Fonte Manrope (arquivo local, `fonts/manrope.woff2`)
 - JavaScript puro (`js/script.js`), só pra animação (contador dos números, barra de progresso crescendo e os cards aparecendo ao rolar a página)
 
 ## Arquivos do projeto
@@ -29,9 +27,12 @@ Tela de Dashboard financeiro do sistema Gestão Pessoal, feita pro projeto de co
 fintech-dashboard-html/
 ├── index.html
 ├── css/
-│   └── style.css
+│   ├── style.css
+│   └── tailwind.css
 ├── js/
 │   └── script.js
+├── fonts/
+│   └── manrope.woff2
 ├── img/
 │   └── icone.png
 └── README.md

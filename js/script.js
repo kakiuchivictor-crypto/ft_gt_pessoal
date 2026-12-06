@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function animateProgressBars() {
-  const bars = document.querySelectorAll('.progress-fill');
+  const bars = document.querySelectorAll('.barra-progresso');
   bars.forEach((bar, index) => {
     const target = bar.dataset.width || '0';
     setTimeout(() => {
@@ -52,10 +52,10 @@ function animateCounters() {
 }
 
 function setupRevealOnScroll() {
-  const elements = document.querySelectorAll('.reveal');
+  const elements = document.querySelectorAll('.aparecer');
 
   if (!('IntersectionObserver' in window)) {
-    elements.forEach((el) => el.classList.add('is-visible'));
+    elements.forEach((el) => el.classList.add('visivel'));
     return;
   }
 
@@ -63,7 +63,7 @@ function setupRevealOnScroll() {
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
+          entry.target.classList.add('visivel');
           observer.unobserve(entry.target);
         }
       });

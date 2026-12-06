@@ -1,5 +1,13 @@
 /* estilo do dashboard */
 
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('../fonts/manrope.woff2') format('woff2');
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -12,14 +20,14 @@ h1, h2, h3 {
   letter-spacing: -0.01em;
 }
 
-.brand-text {
+.nome-marca {
   font-weight: 600;
   letter-spacing: -0.01em;
   color: #f1f5f9;
 }
 
 /* logo */
-.logo-mark {
+.logo {
   display: inline-flex;
   width: 2rem;
   height: 2rem;
@@ -27,14 +35,14 @@ h1, h2, h3 {
   overflow: hidden;
   flex-shrink: 0;
 }
-.logo-mark--lg {
+.logo-grande {
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 0.75rem;
 }
 
 /* menu lateral (pc) */
-.nav-link {
+.link-menu {
   position: relative;
   display: flex;
   align-items: center;
@@ -45,18 +53,18 @@ h1, h2, h3 {
   color: #94a3b8;
   transition: color .2s ease, background-color .2s ease, transform .2s ease;
 }
-.nav-link:hover {
+.link-menu:hover {
   color: #ffffff;
   background-color: rgba(255, 255, 255, 0.06);
   transform: translateX(3px);
 }
-.nav-link.active {
+.link-menu.ativo {
   color: #ffffff;
   font-weight: 600;
   background-color: rgba(255, 255, 255, 0.07);
 }
-.nav-link.active::before,
-.nav-link:hover::before {
+.link-menu.ativo::before,
+.link-menu:hover::before {
   content: "";
   position: absolute;
   left: 0;
@@ -66,13 +74,13 @@ h1, h2, h3 {
   border-radius: 0 3px 3px 0;
   background: #3b82f6;
 }
-.nav-link:hover::before {
+.link-menu:hover::before {
   background: #3b82f6;
   opacity: 0.6;
 }
 
 /* menu do celular */
-.nav-pill {
+.item-menu {
   flex-shrink: 0;
   padding: 0.4rem 0.85rem;
   border-radius: 0.6rem;
@@ -82,18 +90,18 @@ h1, h2, h3 {
   transition: color .2s ease, background-color .2s ease;
   white-space: nowrap;
 }
-.nav-pill:hover {
+.item-menu:hover {
   color: #ffffff;
   background-color: rgba(255, 255, 255, 0.08);
 }
-.nav-pill--active {
+.ativo {
   background-color: rgba(255, 255, 255, 0.1);
   color: #ffffff;
   font-weight: 600;
 }
 
 /* bolinha do alerta */
-.icon-badge {
+.icone-circulo {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -103,7 +111,7 @@ h1, h2, h3 {
 }
 
 /* bolinha da categoria */
-.cat-dot {
+.bolinha {
   width: 0.6rem;
   height: 0.6rem;
   border-radius: 9999px;
@@ -111,7 +119,7 @@ h1, h2, h3 {
 }
 
 /* etiqueta da categoria na tabela */
-.category-pill {
+.etiqueta {
   display: inline-block;
   font-size: 0.75rem;
   font-weight: 600;
@@ -121,70 +129,70 @@ h1, h2, h3 {
 }
 
 /* card do alerta */
-.alert-card {
+.cartao-alerta {
   border-left-width: 4px;
   border-radius: 0 0.75rem 0.75rem 0;
   padding: 0.75rem;
   transition: transform .2s ease, box-shadow .2s ease;
 }
-.alert-card:hover {
+.cartao-alerta:hover {
   transform: translateX(2px);
 }
-.alert-card--danger {
+.alerta-vermelho {
   border-color: #ef4444;
   background: #fef2f2;
 }
-.alert-card--warning {
+.alerta-atencao {
   border-color: #f59e0b;
   background: #fffbeb;
 }
-.alert-card--success {
+.alerta-verde {
   border-color: #10b981;
   background: #ecfdf5;
 }
 
 /* efeito ao passar o mouse no card */
-.card-hover {
+.cartao-hover {
   transition: transform .25s ease, box-shadow .25s ease;
 }
-.card-hover:hover {
+.cartao-hover:hover {
   transform: translateY(-3px);
   box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.12);
 }
 
 /* efeito ao passar o mouse na linha da tabela */
-.table-row-hover {
+.linha-hover {
   transition: background-color .15s ease;
 }
-.table-row-hover:hover {
+.linha-hover:hover {
   background-color: #f8fafc;
 }
 
 /* barra de progresso, anima no JS */
-.progress-fill {
+.barra-progresso {
   transition: width 1.1s cubic-bezier(.4, 0, .2, 1);
 }
 
 /* aparece suave quando rola a página */
-.reveal {
+.aparecer {
   opacity: 0;
   transform: translateY(14px);
   transition: opacity .6s ease, transform .6s ease;
 }
-.reveal.is-visible {
+.aparecer.visivel {
   opacity: 1;
   transform: translateY(0);
 }
 
 /* barrinha de rolagem do menu do celular */
-.nav-scroll::-webkit-scrollbar {
+.menu-rolagem::-webkit-scrollbar {
   height: 4px;
 }
-.nav-scroll::-webkit-scrollbar-thumb {
+.menu-rolagem::-webkit-scrollbar-thumb {
   background-color: rgba(255, 255, 255, 0.2);
   border-radius: 9999px;
 }
-.nav-scroll {
+.menu-rolagem {
   scrollbar-width: thin;
   scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
 }

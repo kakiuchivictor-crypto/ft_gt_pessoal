@@ -8,12 +8,7 @@
 
 <link rel="icon" type="image/png" href="img/icone.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<script src="https://cdn.tailwindcss.com"></script>
-
+<link rel="stylesheet" href="css/tailwind.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="bg-slate-100 text-slate-900 min-h-screen">
@@ -23,39 +18,39 @@
   <!-- barra de cima (celular) -->
   <header class="md:hidden sticky top-0 z-20 bg-slate-900 text-white px-4 py-3 flex items-center justify-between shadow-md">
     <div class="flex items-center gap-2">
-      <span class="logo-mark">
+      <span class="logo">
         <img src="img/icone.png" alt="Gestão Pessoal" class="w-full h-full object-cover">
       </span>
-      <span class="brand-text text-lg">Gestão Pessoal</span>
+      <span class="nome-marca text-lg">Gestão Pessoal</span>
     </div>
     <span class="text-xs font-semibold text-slate-300">Dezembro 2026</span>
   </header>
 
   <!-- menu que rola (celular) -->
-  <nav class="md:hidden bg-slate-900 px-3 pb-3 flex gap-2 overflow-x-auto nav-scroll border-b border-slate-800">
-    <a href="#" class="nav-pill nav-pill--active">Dashboard</a>
-    <a href="#" class="nav-pill">Registrar despesa</a>
-    <a href="#" class="nav-pill">Despesas</a>
-    <a href="#" class="nav-pill">Categorias</a>
-    <a href="#" class="nav-pill">Limites</a>
-    <a href="#" class="nav-pill">Alertas</a>
+  <nav class="md:hidden bg-slate-900 px-3 pb-3 flex gap-2 overflow-x-auto menu-rolagem border-b border-slate-800">
+    <a href="#" class="item-menu ativo">Dashboard</a>
+    <a href="#" class="item-menu">Registrar despesa</a>
+    <a href="#" class="item-menu">Despesas</a>
+    <a href="#" class="item-menu">Categorias</a>
+    <a href="#" class="item-menu">Limites</a>
+    <a href="#" class="item-menu">Alertas</a>
   </nav>
 
   <!-- menu lateral (pc) -->
   <aside class="hidden md:flex md:flex-col md:w-64 bg-slate-900 text-white shrink-0">
     <div class="flex items-center gap-2.5 px-6 py-6">
-      <span class="logo-mark logo-mark--lg">
+      <span class="logo logo-grande">
         <img src="img/icone.png" alt="Gestão Pessoal" class="w-full h-full object-cover">
       </span>
-      <span class="brand-text text-xl">Gestão Pessoal</span>
+      <span class="nome-marca text-xl">Gestão Pessoal</span>
     </div>
     <nav class="flex-1 px-4 space-y-1 mt-2">
-      <a href="#" class="nav-link active">Dashboard</a>
-      <a href="#" class="nav-link">Registrar despesa</a>
-      <a href="#" class="nav-link">Despesas</a>
-      <a href="#" class="nav-link">Categorias</a>
-      <a href="#" class="nav-link">Limites</a>
-      <a href="#" class="nav-link">Alertas</a>
+      <a href="#" class="link-menu ativo">Dashboard</a>
+      <a href="#" class="link-menu">Registrar despesa</a>
+      <a href="#" class="link-menu">Despesas</a>
+      <a href="#" class="link-menu">Categorias</a>
+      <a href="#" class="link-menu">Limites</a>
+      <a href="#" class="link-menu">Alertas</a>
     </nav>
     <div class="px-6 py-5 border-t border-slate-800">
       <p class="text-xs text-slate-500">Gestão Pessoal &copy; 2026</p>
@@ -79,22 +74,22 @@
 
     <!-- cards com os números -->
     <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-      <div class="card-hover reveal bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+      <div class="cartao-hover aparecer bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
         <p class="text-sm text-slate-500">Total gasto no mês</p>
         <p class="text-2xl font-bold text-slate-900 mt-1" data-count="3240" data-type="currency">R$ 0,00</p>
         <p class="text-xs font-semibold text-emerald-600 mt-2">&darr; 5% vs. novembro</p>
       </div>
-      <div class="card-hover reveal bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+      <div class="cartao-hover aparecer bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
         <p class="text-sm text-slate-500">Lançamentos no mês</p>
         <p class="text-2xl font-bold text-slate-900 mt-1" data-count="27" data-type="integer">0</p>
         <p class="text-xs text-slate-400 mt-2">despesas registradas</p>
       </div>
-      <div class="card-hover reveal bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+      <div class="cartao-hover aparecer bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
         <p class="text-sm text-slate-500">Categoria com mais gasto</p>
         <p class="text-2xl font-bold text-slate-900 mt-1">Moradia</p>
         <p class="text-xs text-slate-400 mt-2">R$ 1.450,00 este mês</p>
       </div>
-      <div class="card-hover reveal bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+      <div class="cartao-hover aparecer bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
         <p class="text-sm text-slate-500">Alertas ativos</p>
         <p class="text-2xl font-bold text-red-600 mt-1" data-count="2" data-type="integer">0</p>
         <p class="text-xs text-slate-400 mt-2">requerem atenção</p>
@@ -105,61 +100,61 @@
     <section class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
 
       <!-- gasto por categoria -->
-      <div class="reveal lg:col-span-2 bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+      <div class="aparecer lg:col-span-2 bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
         <h2 class="font-bold text-slate-900 mb-5">Gasto por categoria</h2>
 
         <div class="space-y-5">
           <div>
             <div class="flex items-center justify-between mb-1.5">
-              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="cat-dot" style="background:#dc2626"></span>Moradia</span>
+              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="bolinha" style="background:#dc2626"></span>Moradia</span>
               <span class="text-sm font-semibold text-slate-800">R$ 1.400,00</span>
             </div>
             <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
-              <div class="progress-fill h-full bg-red-600 rounded-full" style="width:0%" data-width="100"></div>
+              <div class="barra-progresso h-full bg-red-600 rounded-full" style="width:0%" data-width="100"></div>
             </div>
             <p class="text-xs text-slate-400 mt-1">R$ 1.450,00 de R$ 1.400,00 &middot; 104%</p>
           </div>
 
           <div>
             <div class="flex items-center justify-between mb-1.5">
-              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="cat-dot" style="background:#d97706"></span>Alimentação</span>
+              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="bolinha" style="background:#d97706"></span>Alimentação</span>
               <span class="text-sm font-semibold text-slate-800">R$ 850,00</span>
             </div>
             <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
-              <div class="progress-fill h-full bg-amber-500 rounded-full" style="width:0%" data-width="92"></div>
+              <div class="barra-progresso h-full bg-amber-500 rounded-full" style="width:0%" data-width="92"></div>
             </div>
             <p class="text-xs text-slate-400 mt-1">R$ 780,00 de R$ 850,00 &middot; 92%</p>
           </div>
 
           <div>
             <div class="flex items-center justify-between mb-1.5">
-              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="cat-dot" style="background:#d97706"></span>Transporte</span>
+              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="bolinha" style="background:#d97706"></span>Transporte</span>
               <span class="text-sm font-semibold text-slate-800">R$ 380,00</span>
             </div>
             <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
-              <div class="progress-fill h-full bg-amber-500 rounded-full" style="width:0%" data-width="84"></div>
+              <div class="barra-progresso h-full bg-amber-500 rounded-full" style="width:0%" data-width="84"></div>
             </div>
             <p class="text-xs text-slate-400 mt-1">R$ 320,00 de R$ 380,00 &middot; 84%</p>
           </div>
 
           <div>
             <div class="flex items-center justify-between mb-1.5">
-              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="cat-dot" style="background:#059669"></span>Lazer</span>
+              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="bolinha" style="background:#059669"></span>Lazer</span>
               <span class="text-sm font-semibold text-slate-800">R$ 300,00</span>
             </div>
             <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
-              <div class="progress-fill h-full bg-emerald-600 rounded-full" style="width:0%" data-width="60"></div>
+              <div class="barra-progresso h-full bg-emerald-600 rounded-full" style="width:0%" data-width="60"></div>
             </div>
             <p class="text-xs text-slate-400 mt-1">R$ 180,00 de R$ 300,00 &middot; 60%</p>
           </div>
 
           <div>
             <div class="flex items-center justify-between mb-1.5">
-              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="cat-dot" style="background:#059669"></span>Saúde</span>
+              <span class="flex items-center gap-2.5 text-sm font-semibold text-slate-800"><span class="bolinha" style="background:#059669"></span>Saúde</span>
               <span class="text-sm font-semibold text-slate-800">R$ 200,00</span>
             </div>
             <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
-              <div class="progress-fill h-full bg-emerald-600 rounded-full" style="width:0%" data-width="60"></div>
+              <div class="barra-progresso h-full bg-emerald-600 rounded-full" style="width:0%" data-width="60"></div>
             </div>
             <p class="text-xs text-slate-400 mt-1">R$ 120,00 de R$ 200,00 &middot; 60%</p>
           </div>
@@ -167,12 +162,12 @@
       </div>
 
       <!-- alertas recentes -->
-      <div class="reveal bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+      <div class="aparecer bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
         <h2 class="font-bold text-slate-900 mb-5">Alertas recentes</h2>
         <div class="space-y-3">
-          <div class="alert-card alert-card--danger">
+          <div class="cartao-alerta alerta-vermelho">
             <div class="flex items-start gap-3">
-              <span class="icon-badge bg-red-100 text-red-600 shrink-0">
+              <span class="icone-circulo bg-red-100 text-red-600 shrink-0">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
                   <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
                   <line x1="12" y1="9" x2="12" y2="13"/>
@@ -185,9 +180,9 @@
               </div>
             </div>
           </div>
-          <div class="alert-card alert-card--warning">
+          <div class="cartao-alerta alerta-atencao">
             <div class="flex items-start gap-3">
-              <span class="icon-badge bg-amber-100 text-amber-600 shrink-0">
+              <span class="icone-circulo bg-amber-100 text-amber-600 shrink-0">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
                   <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
                   <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
@@ -199,9 +194,9 @@
               </div>
             </div>
           </div>
-          <div class="alert-card alert-card--success">
+          <div class="cartao-alerta alerta-verde">
             <div class="flex items-start gap-3">
-              <span class="icon-badge bg-emerald-100 text-emerald-600 shrink-0">
+              <span class="icone-circulo bg-emerald-100 text-emerald-600 shrink-0">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
                   <polyline points="22 4 12 14.01 9 11.01"/>
@@ -218,7 +213,7 @@
     </section>
 
     <!-- últimas despesas -->
-    <section class="reveal bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+    <section class="aparecer bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
       <h2 class="font-bold text-slate-900 mb-4">Últimas despesas</h2>
       <div class="overflow-x-auto">
         <table class="w-full text-sm min-w-[560px]">
@@ -231,34 +226,34 @@
             </tr>
           </thead>
           <tbody class="divide-y divide-slate-100">
-            <tr class="table-row-hover">
+            <tr class="linha-hover">
               <td class="py-3 pr-4 text-slate-500">05/12</td>
               <td class="py-3 pr-4 font-medium text-slate-800">Supermercado do mês</td>
-              <td class="py-3 pr-4"><span class="category-pill bg-rose-50 text-rose-700">Alimentação</span></td>
+              <td class="py-3 pr-4"><span class="etiqueta bg-rose-50 text-rose-700">Alimentação</span></td>
               <td class="py-3 text-right font-semibold text-slate-800">R$ 420,00</td>
             </tr>
-            <tr class="table-row-hover">
+            <tr class="linha-hover">
               <td class="py-3 pr-4 text-slate-500">04/12</td>
               <td class="py-3 pr-4 font-medium text-slate-800">Combustível</td>
-              <td class="py-3 pr-4"><span class="category-pill bg-indigo-50 text-indigo-700">Transporte</span></td>
+              <td class="py-3 pr-4"><span class="etiqueta bg-indigo-50 text-indigo-700">Transporte</span></td>
               <td class="py-3 text-right font-semibold text-slate-800">R$ 180,00</td>
             </tr>
-            <tr class="table-row-hover">
+            <tr class="linha-hover">
               <td class="py-3 pr-4 text-slate-500">03/12</td>
               <td class="py-3 pr-4 font-medium text-slate-800">Conta de energia</td>
-              <td class="py-3 pr-4"><span class="category-pill bg-emerald-50 text-emerald-700">Moradia</span></td>
+              <td class="py-3 pr-4"><span class="etiqueta bg-emerald-50 text-emerald-700">Moradia</span></td>
               <td class="py-3 text-right font-semibold text-slate-800">R$ 210,00</td>
             </tr>
-            <tr class="table-row-hover">
+            <tr class="linha-hover">
               <td class="py-3 pr-4 text-slate-500">02/12</td>
               <td class="py-3 pr-4 font-medium text-slate-800">Cinema com amigos</td>
-              <td class="py-3 pr-4"><span class="category-pill bg-violet-50 text-violet-700">Lazer</span></td>
+              <td class="py-3 pr-4"><span class="etiqueta bg-violet-50 text-violet-700">Lazer</span></td>
               <td class="py-3 text-right font-semibold text-slate-800">R$ 65,00</td>
             </tr>
-            <tr class="table-row-hover">
+            <tr class="linha-hover">
               <td class="py-3 pr-4 text-slate-500">01/12</td>
               <td class="py-3 pr-4 font-medium text-slate-800">Farmácia</td>
-              <td class="py-3 pr-4"><span class="category-pill bg-pink-50 text-pink-700">Saúde</span></td>
+              <td class="py-3 pr-4"><span class="etiqueta bg-pink-50 text-pink-700">Saúde</span></td>
               <td class="py-3 text-right font-semibold text-slate-800">R$ 48,00</td>
             </tr>
           </tbody>
