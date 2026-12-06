@@ -55,7 +55,7 @@
   </nav>
 
   <!-- menu lateral (pc) -->
-  <aside class="hidden md:flex md:flex-col md:w-64 bg-slate-900 text-white shrink-0">
+  <aside class="hidden md:flex md:flex-col md:w-64 md:h-screen md:sticky md:top-0 md:self-start bg-slate-900 text-white shrink-0">
     <div class="flex items-center gap-2.5 px-6 py-6">
       <span class="logo logo-grande">
         <img src="img/icone.png" alt="Gestão Pessoal" class="w-full h-full object-cover">
@@ -71,17 +71,6 @@
       <a href="#" class="link-menu">Alertas</a>
     </nav>
     <div class="px-6 py-5 border-t border-slate-800">
-      <button id="botao-tema-pc" type="button" class="flex items-center gap-2 text-xs text-slate-400 hover:text-white transition mb-3">
-        <svg class="hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14">
-          <circle cx="12" cy="12" r="4"/>
-          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-        </svg>
-        <svg class="dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-        <span class="dark:hidden">Modo escuro</span>
-        <span class="hidden dark:inline">Modo claro</span>
-      </button>
       <p class="text-xs text-slate-500">Gestão Pessoal &copy; 2026</p>
       <p class="text-xs text-slate-500">Controle de despesas pessoais</p>
     </div>
@@ -96,9 +85,20 @@
         <p class="text-xs font-bold tracking-widest text-blue-600 dark:text-blue-400 uppercase">Visão geral</p>
         <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">Dashboard financeiro</h1>
       </div>
-      <span class="hidden md:inline-flex self-start sm:self-auto px-4 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold text-slate-700 dark:text-slate-300 shadow-sm">
-        Dezembro 2026
-      </span>
+      <div class="hidden md:flex items-center gap-3">
+        <span class="px-4 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold text-slate-700 dark:text-slate-300 shadow-sm">
+          Dezembro 2026
+        </span>
+        <button id="botao-tema-pc" type="button" class="p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition" aria-label="Trocar tema claro/escuro">
+          <svg class="hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
     </div>
 
     <!-- cards com os números -->
