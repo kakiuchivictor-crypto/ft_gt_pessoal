@@ -1,29 +1,29 @@
 # Gestão Pessoal - Dashboard
 
-Tela única de **Dashboard financeiro** do sistema Gestão Pessoal, desenvolvido para o projeto de controle de despesas pessoais.
+Tela de Dashboard financeiro do sistema Gestão Pessoal, feita pro projeto de controle de despesas pessoais.
 
 ## Como abrir
 
-Basta abrir o arquivo `index.html` diretamente no navegador (duplo clique). Não é necessário servidor, build ou instalação de dependências.
+É só abrir o `index.html` no navegador (duplo clique). Não precisa de servidor, build nem instalar nada.
 
-> Requer conexão com a internet apenas para carregar o Tailwind CSS (via CDN) e a fonte Inter (Google Fonts).
+> Só precisa de internet pra carregar o Tailwind CSS (CDN) e a fonte Manrope (Google Fonts).
 
-## O que a tela mostra
+## O que tem na tela
 
-- Visão geral de gastos do mês (total, nº de lançamentos, categoria com mais gasto, alertas ativos)
-- Progresso de gasto por categoria em relação ao limite definido (com indicação visual de status: dentro do limite, perto do limite, limite excedido)
+- Resumo do mês: total gasto, quantos lançamentos, categoria que mais gastou e alertas ativos
+- Gasto por categoria comparado com o limite (mostra se tá dentro do limite, perto ou estourado)
 - Alertas recentes
-- Tabela com as últimas despesas registradas
+- Tabela com as últimas despesas
 
-## Tecnologias
+## Tecnologias usadas
 
 - HTML5
-- CSS3 (arquivo próprio em `css/style.css`)
-- [Tailwind CSS](https://tailwindcss.com/) via CDN
-- Fonte [Inter](https://fonts.google.com/specimen/Inter) (Google Fonts)
-- JavaScript puro, sem frameworks (`js/script.js`) — pequenas animações de interface (contadores, barras de progresso e entrada suave dos blocos)
+- CSS3 (`css/style.css`)
+- Tailwind CSS via CDN
+- Fonte Manrope (Google Fonts)
+- JavaScript puro (`js/script.js`), só pra animação (contador dos números, barra de progresso crescendo e os cards aparecendo ao rolar a página)
 
-## Estrutura de arquivos
+## Arquivos do projeto
 
 ```
 fintech-dashboard-html/
@@ -37,9 +37,9 @@ fintech-dashboard-html/
 └── README.md
 ```
 
-## Responsividade
+## Responsivo
 
-O layout se adapta a telas mobile: a barra lateral de navegação vira uma barra superior com menu horizontal rolável, e os cards/tabelas se reorganizam em coluna única.
+No celular o menu lateral vira uma barra no topo com os links lado a lado (rolando), e os cards/tabela ficam em coluna única.
 
 ---
-Projeto acadêmico — FIAP
+Projeto acadêmico FIAP

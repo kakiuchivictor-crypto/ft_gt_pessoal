@@ -1,5 +1,4 @@
-// Gestão Pessoal - Dashboard
-// Pequenas animações de interface (sem alterar nenhum dado real da tela).
+// só uns efeitos visuais, não mexe em nenhum dado real
 
 document.addEventListener('DOMContentLoaded', () => {
   animateProgressBars();

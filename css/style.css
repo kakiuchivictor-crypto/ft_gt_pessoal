@@ -1,4 +1,4 @@
-/* Gestão Pessoal - Dashboard | identidade visual própria */
+/* estilo do dashboard */
 
 html {
   scroll-behavior: smooth;
@@ -18,7 +18,7 @@ h1, h2, h3 {
   color: #f1f5f9;
 }
 
-/* Logomarca */
+/* logo */
 .logo-mark {
   display: inline-flex;
   width: 2rem;
@@ -33,7 +33,7 @@ h1, h2, h3 {
   border-radius: 0.75rem;
 }
 
-/* Navegação lateral (desktop) */
+/* menu lateral (pc) */
 .nav-link {
   position: relative;
   display: flex;
@@ -71,7 +71,7 @@ h1, h2, h3 {
   opacity: 0.6;
 }
 
-/* Pílulas de navegação (mobile) */
+/* menu do celular */
 .nav-pill {
   flex-shrink: 0;
   padding: 0.4rem 0.85rem;
@@ -92,7 +92,7 @@ h1, h2, h3 {
   font-weight: 600;
 }
 
-/* Ícone circular (alertas) */
+/* bolinha do alerta */
 .icon-badge {
   display: inline-flex;
   align-items: center;
@@ -102,7 +102,7 @@ h1, h2, h3 {
   border-radius: 9999px;
 }
 
-/* Indicador de categoria */
+/* bolinha da categoria */
 .cat-dot {
   width: 0.6rem;
   height: 0.6rem;
@@ -110,7 +110,7 @@ h1, h2, h3 {
   display: inline-block;
 }
 
-/* Pill de categoria nas tabelas */
+/* etiqueta da categoria na tabela */
 .category-pill {
   display: inline-block;
   font-size: 0.75rem;
@@ -120,7 +120,7 @@ h1, h2, h3 {
   white-space: nowrap;
 }
 
-/* Cartões de alerta */
+/* card do alerta */
 .alert-card {
   border-left-width: 4px;
   border-radius: 0 0.75rem 0.75rem 0;
@@ -143,7 +143,7 @@ h1, h2, h3 {
   background: #ecfdf5;
 }
 
-/* Hover suave em cartões */
+/* efeito ao passar o mouse no card */
 .card-hover {
   transition: transform .25s ease, box-shadow .25s ease;
 }
@@ -152,7 +152,7 @@ h1, h2, h3 {
   box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.12);
 }
 
-/* Hover em linhas de tabela */
+/* efeito ao passar o mouse na linha da tabela */
 .table-row-hover {
   transition: background-color .15s ease;
 }
@@ -160,12 +160,12 @@ h1, h2, h3 {
   background-color: #f8fafc;
 }
 
-/* Barras de progresso animadas via JS */
+/* barra de progresso, anima no JS */
 .progress-fill {
   transition: width 1.1s cubic-bezier(.4, 0, .2, 1);
 }
 
-/* Entrada suave dos blocos ao rolar a página */
+/* aparece suave quando rola a página */
 .reveal {
   opacity: 0;
   transform: translateY(14px);
@@ -176,7 +176,7 @@ h1, h2, h3 {
   transform: translateY(0);
 }
 
-/* Scrollbar discreta para a navegação horizontal no mobile */
+/* barrinha de rolagem do menu do celular */
 .nav-scroll::-webkit-scrollbar {
   height: 4px;
 }
