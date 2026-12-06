@@ -151,6 +151,17 @@ h1, h2, h3 {
   background: #ecfdf5;
 }
 
+/* mesmos alertas, mas no modo escuro */
+.dark .alerta-vermelho {
+  background: rgba(239, 68, 68, 0.1);
+}
+.dark .alerta-atencao {
+  background: rgba(245, 158, 11, 0.1);
+}
+.dark .alerta-verde {
+  background: rgba(16, 185, 129, 0.1);
+}
+
 /* efeito ao passar o mouse no card */
 .cartao-hover {
   transition: transform .25s ease, box-shadow .25s ease;
@@ -166,6 +177,9 @@ h1, h2, h3 {
 }
 .linha-hover:hover {
   background-color: #f8fafc;
+}
+.dark .linha-hover:hover {
+  background-color: rgba(255, 255, 255, 0.04);
 }
 
 /* barra de progresso, anima no JS */

@@ -4,7 +4,20 @@ document.addEventListener('DOMContentLoaded', () => {
   animateProgressBars();
   animateCounters();
   setupRevealOnScroll();
+  setupTrocaDeTema();
 });
+
+function setupTrocaDeTema() {
+  const botoes = document.querySelectorAll('#botao-tema, #botao-tema-pc');
+
+  botoes.forEach((botao) => {
+    botao.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+      const estaEscuro = document.documentElement.classList.contains('dark');
+      localStorage.setItem('tema', estaEscuro ? 'escuro' : 'claro');
+    });
+  });
+}
 
 function animateProgressBars() {
   const bars = document.querySelectorAll('.barra-progresso');
