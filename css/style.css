@@ -16,6 +16,11 @@ body {
   font-family: 'Manrope', ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
+/* pra trocar de claro pra escuro suave, sem piscar feio */
+body, header, aside, nav, main, section, div, span, p, h1, h2, h3, td, th, tr, table, a, button {
+  transition: background-color .3s ease, color .3s ease, border-color .3s ease;
+}
+
 h1, h2, h3 {
   letter-spacing: -0.01em;
 }
@@ -133,7 +138,7 @@ h1, h2, h3 {
   border-left-width: 4px;
   border-radius: 0 0.75rem 0.75rem 0;
   padding: 0.75rem;
-  transition: transform .2s ease, box-shadow .2s ease;
+  transition: transform .2s ease, box-shadow .2s ease, background-color .3s ease, border-color .3s ease;
 }
 .cartao-alerta:hover {
   transform: translateX(2px);
@@ -164,7 +169,7 @@ h1, h2, h3 {
 
 /* efeito ao passar o mouse no card */
 .cartao-hover {
-  transition: transform .25s ease, box-shadow .25s ease;
+  transition: transform .25s ease, box-shadow .25s ease, background-color .3s ease, border-color .3s ease;
 }
 .cartao-hover:hover {
   transform: translateY(-3px);
@@ -191,7 +196,7 @@ h1, h2, h3 {
 .aparecer {
   opacity: 0;
   transform: translateY(14px);
-  transition: opacity .6s ease, transform .6s ease;
+  transition: opacity .6s ease, transform .6s ease, background-color .3s ease, border-color .3s ease;
 }
 .aparecer.visivel {
   opacity: 1;
